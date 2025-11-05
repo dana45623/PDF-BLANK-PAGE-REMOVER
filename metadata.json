@@ -1,0 +1,5 @@
+{
+  "name": "PDF 空白頁移除工具 / PDF Blank Page Remover",
+  "description": "一個簡單的線上工具，可以上傳您的PDF文件，它會自動偵測並移除所有空白頁面，然後讓您下載簡化後的文件。網站包含廣告以支持營運。/ A simple online tool to upload your PDF, automatically detect and remove all blank pages, and let you download the streamlined document. The site includes ads to support its operation.",
+  "requestFramePermissions": []
+}
